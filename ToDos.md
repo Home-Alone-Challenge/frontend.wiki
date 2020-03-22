@@ -2,7 +2,7 @@
 - [DONE] Change favicon
 - [DONE] Change daily challenge URL (remove user/userId)
 - Handle category names send by backend (all lowercase)
-- change cursor to normal for every challenge and tipp area (white boxes)
+- [DONE] change cursor to normal for every challenge and tipp area (white boxes)
 - fix timer. Count down from 24:00:00
 - open challenge page if a challenge is active
 - increase height of big-btns
