@@ -1,5 +1,5 @@
 - [DONE] Change MainPage Logo
-- Change favicon
+- [DONE] Change favicon
 - Change daily challenge URL (remove user/userId)
 - Handle category names send by backend (all lowercase)
 - change cursor to normal for every challenge and tipp area (white boxes)
