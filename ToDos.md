@@ -1,0 +1,15 @@
+- Change MainPage Logo
+- Change favicon
+- Change daily challenge URL (remove user/userId)
+- Handle category names send by backend (all lowercase)
+- change cursor to normal for every challenge and tipp area (white boxes)
+- fix timer. Count down from 24:00:00
+- open challenge page if a challenge is active
+- increase height of big-btns
+- change sec to s in counter of ChallengePage
+- Fix google-fonts download
+- Fix dissapearing social btns
+- Add TikTok and Instagram btns
+- "responsive" create challenge page
+- edit challenge page (also delete btn)
+- Aufgaben anbieten page - fix position when list is empty
