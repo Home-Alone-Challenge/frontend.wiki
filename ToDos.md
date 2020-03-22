@@ -5,7 +5,7 @@
 - [DONE] change cursor to normal for every challenge and tipp area (white boxes)
 - [DONE] fix timer. Count down from 24:00:00
 - open challenge page if a challenge is active
-- increase height of big-btns
+- [DONE] increase height of big-btns
 - [DONE] change sec to s in counter of ChallengePage
 - Fix google-fonts download
 - Fix dissapearing social btns
