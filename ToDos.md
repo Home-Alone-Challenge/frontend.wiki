@@ -1,6 +1,6 @@
 - [DONE] Change MainPage Logo
 - [DONE] Change favicon
-- Change daily challenge URL (remove user/userId)
+- [DONE] Change daily challenge URL (remove user/userId)
 - Handle category names send by backend (all lowercase)
 - change cursor to normal for every challenge and tipp area (white boxes)
 - fix timer. Count down from 24:00:00
