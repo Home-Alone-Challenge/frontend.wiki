@@ -3,10 +3,10 @@
 - [DONE] Change daily challenge URL (remove user/userId)
 - Handle category names send by backend (all lowercase)
 - [DONE] change cursor to normal for every challenge and tipp area (white boxes)
-- fix timer. Count down from 24:00:00
+- [DONE] fix timer. Count down from 24:00:00
 - open challenge page if a challenge is active
 - increase height of big-btns
-- change sec to s in counter of ChallengePage
+- [DONE] change sec to s in counter of ChallengePage
 - Fix google-fonts download
 - Fix dissapearing social btns
 - Add TikTok and Instagram btns
