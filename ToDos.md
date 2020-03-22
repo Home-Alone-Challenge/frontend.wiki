@@ -12,4 +12,4 @@
 - Add TikTok and Instagram btns
 - "responsive" create challenge page
 - edit challenge page (also delete btn)
-- Aufgaben anbieten page - fix position when list is empty
+- [DONE] Aufgaben anbieten page - fix position when list is empty
