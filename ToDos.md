@@ -11,5 +11,5 @@
 - Fix dissapearing social btns
 - Add TikTok and Instagram btns
 - [DONE] "responsive" create challenge page
-- edit challenge page (also delete btn)
+- [DONE] edit challenge page (also delete btn)
 - [DONE] Aufgaben anbieten page - fix position when list is empty
