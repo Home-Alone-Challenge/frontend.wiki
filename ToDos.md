@@ -1,4 +1,4 @@
-- Change MainPage Logo
+- [DONE] Change MainPage Logo
 - Change favicon
 - Change daily challenge URL (remove user/userId)
 - Handle category names send by backend (all lowercase)
