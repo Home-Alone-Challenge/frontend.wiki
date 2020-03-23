@@ -1,15 +1,15 @@
 - [DONE] Change MainPage Logo
 - [DONE] Change favicon
 - [DONE] Change daily challenge URL (remove user/userId)
-- Handle category names send by backend (all lowercase)
+- [DONE by backend] Handle category names send by backend (all lowercase)
 - [DONE] change cursor to normal for every challenge and tipp area (white boxes)
 - [DONE] fix timer. Count down from 24:00:00
 - open challenge page if a challenge is active
 - [DONE] increase height of big-btns
 - [DONE] change sec to s in counter of ChallengePage
-- Fix google-fonts download
-- Fix dissapearing social btns
+- [WONTFIX] Fix google-fonts download (maybe skip that, we have a lot of other dependencies anyway)
 - Add TikTok and Instagram btns
 - [DONE] "responsive" create challenge page
 - [DONE] edit challenge page (also delete btn)
 - [DONE] Aufgaben anbieten page - fix position when list is empty
+- All page headings are offcenter because of the arrow button. Seen once it cannot been unseen.
